@@ -1,0 +1,9 @@
+{
+  "name": "cayagame-son-kalan",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Son Kalan / Last One Standing: game.cayadev.com için 3D parti oyunu",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" }
+}

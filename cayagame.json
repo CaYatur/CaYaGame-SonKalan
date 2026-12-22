@@ -1,0 +1,395 @@
+{
+  "$schema": "https://game.cayadev.com/schema/cayagame-1.json",
+  "format": 1,
+  "id": "son-kalan",
+  "version": "1.0.0",
+  "name": {
+    "tr": "Son Kalan",
+    "en": "Last One Standing"
+  },
+  "summary": {
+    "tr": "Gökyüzündeki platformlarda 8 kişilik parti oyunu: düşen petekler, renk çağrıları, sumo ve dönen kollar. Yan yana ya da çevrimiçi.",
+    "en": "A party game for 8 on floating platforms: falling honeycomb, colour calls, sumo and spinning arms. Side by side or online."
+  },
+  "descriptionFiles": {
+    "tr": "ABOUT.tr.md",
+    "en": "ABOUT.en.md"
+  },
+  "genre": "Parti",
+  "tags": [
+    "parti",
+    "3d",
+    "çok oyunculu",
+    "arkadaşlarla",
+    "platform",
+    "eleme"
+  ],
+  "languages": {
+    "default": "tr",
+    "supported": [
+      "tr",
+      "en"
+    ],
+    "files": "locales/{lang}.json"
+  },
+  "root": ".",
+  "entry": "index.html",
+  "multiplayer": {
+    "mode": "optional",
+    "minPlayers": 2,
+    "maxPlayers": 8,
+    "publicRooms": true,
+    "privateRooms": true,
+    "quickJoin": true,
+    "lobby": "hub",
+    "chat": true,
+    "spectators": false,
+    "lateJoin": true,
+    "modes": [
+      {
+        "id": "mix",
+        "name": {
+          "tr": "Karışık",
+          "en": "Mix"
+        },
+        "maxPlayers": 8
+      },
+      {
+        "id": "petek",
+        "name": {
+          "tr": "Petek",
+          "en": "Honeycomb"
+        },
+        "maxPlayers": 8
+      },
+      {
+        "id": "renk",
+        "name": {
+          "tr": "Renk",
+          "en": "Colours"
+        },
+        "maxPlayers": 8
+      },
+      {
+        "id": "sumo",
+        "name": {
+          "tr": "Sumo",
+          "en": "Sumo"
+        },
+        "maxPlayers": 8
+      },
+      {
+        "id": "kol",
+        "name": {
+          "tr": "Dönen Kol",
+          "en": "Spinner"
+        },
+        "maxPlayers": 8
+      }
+    ]
+  },
+  "identity": {
+    "nameField": true,
+    "avatarField": true,
+    "defaultAvatar": "assets/img/avatar.png"
+  },
+  "leaderboards": [
+    {
+      "id": "wins",
+      "name": {
+        "tr": "Kazanılan maç",
+        "en": "Matches won"
+      },
+      "order": "desc",
+      "format": "integer",
+      "min": 0,
+      "max": 1000000
+    },
+    {
+      "id": "rounds",
+      "name": {
+        "tr": "Kazanılan tur",
+        "en": "Rounds won"
+      },
+      "order": "desc",
+      "format": "integer",
+      "min": 0,
+      "max": 10000000
+    },
+    {
+      "id": "ko",
+      "name": {
+        "tr": "Aşağı itilen",
+        "en": "Shoved off"
+      },
+      "order": "desc",
+      "format": "integer",
+      "min": 0,
+      "max": 10000000
+    },
+    {
+      "id": "dayanma",
+      "name": {
+        "tr": "Dayanma",
+        "en": "Endurance"
+      },
+      "order": "desc",
+      "format": "integer",
+      "min": 0,
+      "max": 10000000
+    }
+  ],
+  "achievements": [
+    {
+      "id": "first-round",
+      "name": {
+        "tr": "İlk tur",
+        "en": "First round"
+      },
+      "description": {
+        "tr": "Bir tur kazan.",
+        "en": "Win a round."
+      },
+      "hidden": false
+    },
+    {
+      "id": "first-win",
+      "name": {
+        "tr": "Son kalan",
+        "en": "Last one standing"
+      },
+      "description": {
+        "tr": "Bir maç kazan.",
+        "en": "Win a match."
+      },
+      "hidden": false
+    },
+    {
+      "id": "champion",
+      "name": {
+        "tr": "Yenilmez",
+        "en": "Unbeaten"
+      },
+      "description": {
+        "tr": "On maç kazan.",
+        "en": "Win ten matches."
+      },
+      "hidden": false
+    },
+    {
+      "id": "master-petek",
+      "name": {
+        "tr": "Petek ustası",
+        "en": "Honeycomb master"
+      },
+      "description": {
+        "tr": "Petek'te beş tur kazan.",
+        "en": "Win five Honeycomb rounds."
+      },
+      "hidden": false
+    },
+    {
+      "id": "master-renk",
+      "name": {
+        "tr": "Renk ustası",
+        "en": "Colour master"
+      },
+      "description": {
+        "tr": "Renk'te beş tur kazan.",
+        "en": "Win five Colours rounds."
+      },
+      "hidden": false
+    },
+    {
+      "id": "master-sumo",
+      "name": {
+        "tr": "Yokozuna",
+        "en": "Yokozuna"
+      },
+      "description": {
+        "tr": "Sumo'da beş tur kazan.",
+        "en": "Win five Sumo rounds."
+      },
+      "hidden": false
+    },
+    {
+      "id": "master-kol",
+      "name": {
+        "tr": "İp atlama ustası",
+        "en": "Skipping champion"
+      },
+      "description": {
+        "tr": "Dönen Kol'da beş tur kazan.",
+        "en": "Win five Spinner rounds."
+      },
+      "hidden": false
+    },
+    {
+      "id": "high-ground",
+      "name": {
+        "tr": "Yukarısı güzel",
+        "en": "High ground"
+      },
+      "description": {
+        "tr": "En alt kata inmeden bir Petek turu kazan.",
+        "en": "Win a Honeycomb round without reaching the bottom floor."
+      },
+      "hidden": false
+    },
+    {
+      "id": "triple-shove",
+      "name": {
+        "tr": "Üçü bir arada",
+        "en": "Three in one"
+      },
+      "description": {
+        "tr": "Bir turda üç kişiyi aşağı it.",
+        "en": "Shove three players off in one round."
+      },
+      "hidden": false
+    },
+    {
+      "id": "shove-50",
+      "name": {
+        "tr": "Kalabalık sevmem",
+        "en": "I like my space"
+      },
+      "description": {
+        "tr": "Toplam elli kişiyi aşağı it.",
+        "en": "Shove fifty players off in total."
+      },
+      "hidden": false
+    },
+    {
+      "id": "clean-sweep",
+      "name": {
+        "tr": "Hepsi benim",
+        "en": "All mine"
+      },
+      "description": {
+        "tr": "Bir maçın bütün turlarını kazan.",
+        "en": "Win every round of a match."
+      },
+      "hidden": false
+    },
+    {
+      "id": "comeback",
+      "name": {
+        "tr": "Geri dönüş",
+        "en": "Comeback"
+      },
+      "description": {
+        "tr": "İlk turda sonuncu olduğun maçı kazan.",
+        "en": "Win a match after coming last in the first round."
+      },
+      "hidden": false
+    },
+    {
+      "id": "hard-win",
+      "name": {
+        "tr": "Zor iş",
+        "en": "Hard work"
+      },
+      "description": {
+        "tr": "Zor botlara karşı bir maç kazan.",
+        "en": "Win a match against hard bots."
+      },
+      "hidden": false
+    },
+    {
+      "id": "online-win",
+      "name": {
+        "tr": "Arkadaşlar arasında",
+        "en": "Among friends"
+      },
+      "description": {
+        "tr": "Çevrimiçi bir maç kazan.",
+        "en": "Win an online match."
+      },
+      "hidden": false
+    },
+    {
+      "id": "endure-5",
+      "name": {
+        "tr": "Isındım",
+        "en": "Warmed up"
+      },
+      "description": {
+        "tr": "Dayanma'da beş aşama geç.",
+        "en": "Clear five Endurance stages."
+      },
+      "hidden": false
+    },
+    {
+      "id": "endure-10",
+      "name": {
+        "tr": "Hâlâ buradayım",
+        "en": "Still here"
+      },
+      "description": {
+        "tr": "Dayanma'da on aşama geç.",
+        "en": "Clear ten Endurance stages."
+      },
+      "hidden": true
+    }
+  ],
+  "cloudSave": true,
+  "media": {
+    "icon": "assets/img/icon-512.png",
+    "cover": "assets/img/cover.webp",
+    "screenshots": [
+      "assets/img/shot-1.webp",
+      "assets/img/shot-2.webp",
+      "assets/img/shot-3.webp",
+      "assets/img/shot-4.webp"
+    ],
+    "accent": "#ff6b5e"
+  },
+  "display": {
+    "orientation": "landscape",
+    "background": "#0a0d14"
+  },
+  "input": [
+    "keyboard",
+    "mouse",
+    "gamepad",
+    "touch"
+  ],
+  "permissions": [
+    "fullscreen",
+    "gamepad"
+  ],
+  "ageRating": "everyone",
+  "credits": [
+    {
+      "name": "Çağan Turgut (CaYaDev)",
+      "role": {
+        "tr": "Yapım",
+        "en": "Made by"
+      },
+      "url": "https://cayadev.com"
+    },
+    {
+      "name": "three.js (MIT)",
+      "role": {
+        "tr": "3D çizim kütüphanesi",
+        "en": "3D rendering library"
+      },
+      "url": "https://threejs.org"
+    },
+    {
+      "name": "Geist (Vercel, SIL OFL 1.1)",
+      "role": {
+        "tr": "Yazı tipi",
+        "en": "Typeface"
+      },
+      "url": "https://vercel.com/font"
+    }
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/CaYatur/CaYaGame-SonKalan",
+  "releaseNotes": {
+    "tr": "İlk sürüm: dört oyun türü, Dayanma, aynı cihazda 4, çevrimiçi 8 oyuncu.",
+    "en": "First release: four game types, Endurance, 4 players on one device and 8 online."
+  }
+}
